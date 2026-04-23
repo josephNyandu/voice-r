@@ -187,7 +187,7 @@ internal sealed class DictationBarForm : Form
             g.FillEllipse(gb, cx - 10, cy - 10, 20, 20);
 
         // Text
-        var text = "Click or press Ctrl+P to dictate";
+        var text = "Click or hold Ctrl + Win to start dictating";
         using var font = UiTheme.Display(9f, FontStyle.Bold);
         var col = _hoverBar ? UiTheme.Cream : UiTheme.CreamMuted;
         var textRect = new Rectangle(44, 0, r.Width - 54, r.Height);

@@ -20,27 +20,27 @@ public partial class Form1 : Form
         if (DesignMode)
             return;
 
-        // Ctrl+P global (bloque le même raccourci dans les autres apps tant que ce programme tourne).
+        // Ctrl + Win global (bloque le même raccourci dans les autres apps tant que ce programme tourne).
         if (!NativeMethods.RegisterHotKey(
                 Handle,
                 HotkeyId,
-                NativeMethods.ModControl,
+                NativeMethods.ModControl | NativeMethods.ModWin,
                 (uint)Keys.P))
         {
             var err = Marshal.GetLastWin32Error();
-            AppLog.Error($"Échec RegisterHotKey Ctrl+P — code Win32 {err}");
+            AppLog.Error($"Échec RegisterHotKey Ctrl+Win — code Win32 {err}");
             MessageBox.Show(
                 this,
-                $"Impossible d'enregistrer Ctrl+P (code Win32 : {err}).\n" +
+                $"Impossible d'enregistrer Ctrl + Win (code Win32 : {err}).\n" +
                 "Un autre programme utilise peut-être déjà ce raccourci.",
-                "Ctrl+P Modal",
+                "Ctrl+Win Modal",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Warning);
             return;
         }
 
         _hotkeyRegistered = true;
-        AppLog.Info("Hotkey Ctrl+P enregistré avec succès");
+        AppLog.Info("Hotkey Ctrl+Win enregistré avec succès");
     }
 
     protected override void OnHandleDestroyed(EventArgs e)
@@ -78,7 +78,7 @@ public partial class Form1 : Form
             return;
         }
 
-        AppLog.Debug("Ouverture du widget d'enregistrement (Ctrl+P)");
+        AppLog.Debug("Ouverture du widget d'enregistrement (Ctrl+Win)");
         _widget = new RecordWidgetForm();
         _widget.FormClosed += (_, _) =>
         {

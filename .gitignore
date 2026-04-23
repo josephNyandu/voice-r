@@ -1,19 +1,107 @@
-# Build
-bin/
-obj/
-out/
-publish/
-artifacts/
-[Rr]elease/
-[Dd]ebug/
-
-# Visual Studio / Rider
-.vs/
+```
+# Compiled and build artifacts
+*.obj
+*.exe
+*.dll
+*.pdb
 *.user
-*.suo
-*.userosscache
-*.sln.docstates
+*.aps
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.exp
+*.lib
+*.bsc
+*.sbr
+*.res
+*.pch
+*.o
+*.a
+*.so
+*.dylib
+*.nib
+*.cache
+*.pyc
+*.pyo
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tgz
+*.rar
+*.7z
+*.gz
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 
-# OS
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.npm/
+.yarn/
+bower_components/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.backup
+*~
+.DS_Store
 Thumbs.db
-Desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
+*.rej
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+Thumbs.db
+```
