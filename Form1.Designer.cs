@@ -40,7 +40,7 @@ partial class Form1
         labelInfo.BackColor = Color.Transparent;
         labelInfo.Padding = new Padding(4, 8, 4, 12);
         labelInfo.Text =
-            "Station d’écoute : raccourci global Ctrl+P.\n" +
+            "Station d’écoute : raccourci global Ctrl + Win.\n" +
             "Chaque pression ouvre la cabine vocale (note audio).\n\n" +
             "Fermez cette fenêtre pour libérer le raccourci.";
         labelInfo.TextAlign = ContentAlignment.TopCenter;
@@ -71,7 +71,7 @@ partial class Form1
         Controls.Add(panelShell);
         MinimumSize = new Size(380, 220);
         StartPosition = FormStartPosition.CenterScreen;
-        Text = "Ctrl+P — station";
+        Text = "Ctrl + Win — station";
         panelShell.ResumeLayout(false);
         ResumeLayout(false);
     }
