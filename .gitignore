@@ -1,0 +1,19 @@
+# Build
+bin/
+obj/
+out/
+publish/
+artifacts/
+[Rr]elease/
+[Dd]ebug/
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS
+Thumbs.db
+Desktop.ini
